@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/jayanth3146/leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/jayanth3146/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/jayanth3146/leetcode/tree/master/0085-maximal-rectangle) |
+| [0227-basic-calculator-ii](https://github.com/jayanth3146/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0496-next-greater-element-i](https://github.com/jayanth3146/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/jayanth3146/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/jayanth3146/leetcode/tree/master/0735-asteroid-collision) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jayanth3146/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/jayanth3146/leetcode/tree/master/0125-valid-palindrome) |
+| [0227-basic-calculator-ii](https://github.com/jayanth3146/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/jayanth3146/leetcode/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/jayanth3146/leetcode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/jayanth3146/leetcode/tree/master/0680-valid-palindrome-ii) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/jayanth3146/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/jayanth3146/leetcode/tree/master/0189-rotate-array) |
+| [0227-basic-calculator-ii](https://github.com/jayanth3146/leetcode/tree/master/0227-basic-calculator-ii) |
 ## Newton's Method
 |  |
 | ------- |
