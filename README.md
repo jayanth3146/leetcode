@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/jayanth3146/leetcode/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/jayanth3146/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/jayanth3146/leetcode/tree/master/0227-basic-calculator-ii) |
+| [0394-decode-string](https://github.com/jayanth3146/leetcode/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/jayanth3146/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/jayanth3146/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/jayanth3146/leetcode/tree/master/0735-asteroid-collision) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/jayanth3146/leetcode/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/jayanth3146/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/jayanth3146/leetcode/tree/master/0344-reverse-string) |
+| [0394-decode-string](https://github.com/jayanth3146/leetcode/tree/master/0394-decode-string) |
 | [0647-palindromic-substrings](https://github.com/jayanth3146/leetcode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/jayanth3146/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/jayanth3146/leetcode/tree/master/0844-backspace-string-compare) |
@@ -230,4 +232,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/jayanth3146/leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/jayanth3146/leetcode/tree/master/0844-backspace-string-compare) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/jayanth3146/leetcode/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
