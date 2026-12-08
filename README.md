@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jayanth3146/leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/jayanth3146/leetcode/tree/master/0013-roman-to-integer) |
 | [0496-next-greater-element-i](https://github.com/jayanth3146/leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/jayanth3146/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/jayanth3146/leetcode/tree/master/0904-fruit-into-baskets) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jayanth3146/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/jayanth3146/leetcode/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/jayanth3146/leetcode/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/jayanth3146/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/jayanth3146/leetcode/tree/master/0344-reverse-string) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/jayanth3146/leetcode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/jayanth3146/leetcode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/jayanth3146/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/jayanth3146/leetcode/tree/master/0189-rotate-array) |
