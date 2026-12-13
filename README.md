@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/jayanth3146/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/jayanth3146/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/jayanth3146/leetcode/tree/master/1544-make-the-string-great) |
+| [1844-replace-all-digits-with-characters](https://github.com/jayanth3146/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/jayanth3146/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/jayanth3146/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/jayanth3146/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
