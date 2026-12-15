@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/jayanth3146/leetcode/tree/master/1552-magnetic-force-between-two-balls) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/jayanth3146/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/jayanth3146/leetcode/tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayanth3146/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/jayanth3146/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/jayanth3146/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/jayanth3146/leetcode/tree/master/0085-maximal-rectangle) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayanth3146/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Simulation
 |  |
 | ------- |
@@ -259,11 +261,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/jayanth3146/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayanth3146/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/jayanth3146/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/jayanth3146/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/jayanth3146/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Graph Theory
 |  |
 | ------- |
